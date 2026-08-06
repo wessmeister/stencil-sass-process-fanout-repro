@@ -1,0 +1,9 @@
+$accent: #0066cc;
+$surface: #f4f6f8;
+$space: 0.25rem;
+
+@mixin card-surface {
+  color: $accent;
+  background: $surface;
+  border: 1px solid color-mix(in srgb, $accent 25%, transparent);
+}

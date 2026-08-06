@@ -1,0 +1,18 @@
+{
+  "name": "stencil-sass-process-fanout-repro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal reproduction for @stencil/sass embedded compiler process fan-out",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-fixture.mjs",
+    "benchmark:current": "npm run generate && node scripts/benchmark.mjs current",
+    "benchmark:baseline": "npm run generate && node scripts/benchmark.mjs baseline"
+  },
+  "devDependencies": {
+    "@stencil/core": "4.43.5",
+    "@stencil/sass-baseline": "npm:@stencil/sass@3.0.12",
+    "@stencil/sass-current": "npm:@stencil/sass@3.3.2"
+  }
+}
